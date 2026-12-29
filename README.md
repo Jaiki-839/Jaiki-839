@@ -5,7 +5,7 @@
 <br />
 
 <a href="https://github.com/Jaiki-839">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=Native+macOS+apps+with+Swift%2C+Rust+%26+Tauri+v2;Autonomous+AI+agents+%26+developer+CLIs;Full-stack+web%2C+WebGL+%26+security+tools;Open+to+remote+roles+%26+collaboration" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=Frontend%2C+systems+%26+web+developer;Native+macOS+apps+with+Swift%2C+Rust+%26+Tauri+v2;Interactive+web%2C+UI+%26+WebGL+experiences;Open+to+remote+roles+%26+collaboration" alt="Typing SVG" />
 </a>
 
 </div>
@@ -14,10 +14,10 @@
 
 ### 👨‍💻 About Me
 
-I build **end-to-end software that ships** — native macOS apps, autonomous AI agents, developer CLIs, security scanners, and modern full-stack web apps.
+I build **clean, high-performance interfaces and native systems** — macOS desktop apps, interactive web &amp; WebGL experiences, developer CLIs, and desktop utilities.
 
-- 🔭 **Shipping:** [**Chronix**](https://github.com/Jaiki-839/chronix) (macOS widgets & live wallpapers) and the **ZYRO** ecosystem ([Voice Agent](https://github.com/Jaiki-839/Zyro-voice-agent) + [CLI](https://github.com/Jaiki-839/zyro-cli))
-- 🌐 **Location:** Remote — **open to engineering roles & open-source collaboration**
+- 🔭 **Shipping:** [**Chronix**](https://github.com/Jaiki-839/chronix) (macOS widgets & live wallpapers) and the **ZYRO** projects ([Voice Agent](https://github.com/Jaiki-839/Zyro-voice-agent) + [CLI](https://github.com/Jaiki-839/zyro-cli))
+- 🌐 **Location:** Remote — **open to frontend, systems &amp; web engineering roles**
 
 ---
 
@@ -51,12 +51,11 @@ I build **end-to-end software that ships** — native macOS apps, autonomous AI 
 
 <br /><br />
 
-**Backend & AI**
+**Backend**
 <br />
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
 <img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.js" />
-<img src="https://img.shields.io/badge/Google%20Gemini-8B5CF6?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge" alt="OpenAI" />
 
 <br /><br />
 
