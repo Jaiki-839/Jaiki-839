@@ -16,7 +16,7 @@
 
 I build **clean, high-performance interfaces and native systems** — macOS desktop apps, interactive web &amp; WebGL experiences, developer CLIs, and desktop utilities.
 
-- 🔭 **Shipping:** [**Chronix**](https://github.com/Jaiki-839/chronix) (macOS widgets & live wallpapers) and the **ZYRO** projects ([Voice Agent](https://github.com/Jaiki-839/Zyro-voice-agent) + [CLI](https://github.com/Jaiki-839/zyro-cli))
+- 🔭 **Shipping:** [**Chronix**](https://github.com/Jaiki-839/chronix) (macOS widgets & live wallpapers), [**OSITS**](https://github.com/Jaiki-839/osits) (public phone-number OSINT), and the **ZYRO** projects ([Voice Agent](https://github.com/Jaiki-839/Zyro-voice-agent) + [CLI](https://github.com/Jaiki-839/zyro-cli))
 - 🌐 **Location:** Remote — **open to frontend systems &amp; web engineering roles**
 
 ---
@@ -136,7 +136,7 @@ I build **clean, high-performance interfaces and native systems** — macOS desk
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/Jaiki-839/Cyber-sec"><b>🛡️ CyberShield</b></a>
       <br />
       <sub>Terminal security scanner with code/log/header checks, risk scoring &amp; PDF/JSON reports.</sub>
@@ -146,6 +146,17 @@ I build **clean, high-performance interfaces and native systems** — macOS desk
       <img src="https://img.shields.io/badge/28%20Tests-10B981?style=flat-square" alt="28 Tests" />
       <br /><br />
       <a href="https://github.com/Jaiki-839/Cyber-sec">Repo →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Jaiki-839/osits"><b>🔎 OSITS</b></a>
+      <br />
+      <sub>Public phone-number OSINT platform with numbering-plan checks, cited web mentions &amp; HMAC privacy.</sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/Next.js%2015-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/35%20Tests-10B981?style=flat-square" alt="35 Tests" />
+      <br /><br />
+      <a href="https://github.com/Jaiki-839/osits">Repo →</a>
     </td>
   </tr>
 </table>
