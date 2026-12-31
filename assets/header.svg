@@ -50,7 +50,7 @@
     <rect x="440" y="116" width="320" height="2" rx="1" fill="url(#accentLine)"/>
 
     <text x="600" y="148" text-anchor="middle" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="0.4">
-      Frontend, Systems &amp; Web Developer
+      Frontend Systems &amp; Web Developer
     </text>
 
     <!-- Border -->

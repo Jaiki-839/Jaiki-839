@@ -5,7 +5,7 @@
 <br />
 
 <a href="https://github.com/Jaiki-839">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=Frontend%2C+systems+%26+web+developer;Native+macOS+apps+with+Swift%2C+Rust+%26+Tauri+v2;Interactive+web%2C+UI+%26+WebGL+experiences;Open+to+remote+roles+%26+collaboration" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=Frontend+systems+%26+web+developer;Native+macOS+apps+with+Swift%2C+Rust+%26+Tauri+v2;Interactive+web%2C+UI+%26+WebGL+experiences;Open+to+remote+roles+%26+collaboration" alt="Typing SVG" />
 </a>
 
 </div>
@@ -17,7 +17,7 @@
 I build **clean, high-performance interfaces and native systems** — macOS desktop apps, interactive web &amp; WebGL experiences, developer CLIs, and desktop utilities.
 
 - 🔭 **Shipping:** [**Chronix**](https://github.com/Jaiki-839/chronix) (macOS widgets & live wallpapers) and the **ZYRO** projects ([Voice Agent](https://github.com/Jaiki-839/Zyro-voice-agent) + [CLI](https://github.com/Jaiki-839/zyro-cli))
-- 🌐 **Location:** Remote — **open to frontend, systems &amp; web engineering roles**
+- 🌐 **Location:** Remote — **open to frontend systems &amp; web engineering roles**
 
 ---
 
