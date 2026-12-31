@@ -16,8 +16,21 @@
 
 I build **clean, high-performance interfaces and native systems** — macOS desktop apps, interactive web &amp; WebGL experiences, developer CLIs, and desktop utilities.
 
-- 🔭 **Shipping:** [**Chronix**](https://github.com/Jaiki-839/chronix) (macOS widgets & live wallpapers), [**OSITS**](https://github.com/Jaiki-839/osits) (public phone-number OSINT), and the **ZYRO** projects ([Voice Agent](https://github.com/Jaiki-839/Zyro-voice-agent) + [CLI](https://github.com/Jaiki-839/zyro-cli))
+- 🔭 **Shipping:** [**ScriptKit**](https://github.com/Jaiki-839/ScriptKit) (Rust-powered programming language for developer automation), [**Chronix**](https://github.com/Jaiki-839/chronix) (macOS widgets & live wallpapers), [**OSITS**](https://github.com/Jaiki-839/osits) (public phone-number OSINT), and the **ZYRO** projects ([Voice Agent](https://github.com/Jaiki-839/Zyro-voice-agent) + [CLI](https://github.com/Jaiki-839/zyro-cli))
+- 🧪 **Exploring:** Rust language engineering, interpreter architecture, garbage collection, and developer tooling (including the upcoming ScriptKit VS Code extension)
 - 🌐 **Location:** Remote — **open to frontend systems &amp; web engineering roles**
+
+---
+
+### 🎉 2027 — A New Year, A New Language
+
+> **Introducing [ScriptKit](https://github.com/Jaiki-839/ScriptKit)** — an independent, Rust-powered programming language designed for developer automation.
+>
+> The first working prototype (`v0.0.1`) features a custom lexer, parser, tree-walking interpreter, lexical closures, mark-and-sweep garbage collection, runtime type annotations, and a native CLI (`563 KB` release binary, zero external crates).
+>
+> **Built in 2026. Open-sourced in 2027.**
+>
+> [**Explore Repo →**](https://github.com/Jaiki-839/ScriptKit) &nbsp;·&nbsp; [**v0.0.1 Release →**](https://github.com/Jaiki-839/ScriptKit/releases/tag/v0.0.1) &nbsp;·&nbsp; [**Roadmap →**](https://github.com/Jaiki-839/ScriptKit/blob/main/ROADMAP.md) *(upcoming: static type system, bytecode VM &amp; ScriptKit VS Code extension)*
 
 ---
 
@@ -87,6 +100,20 @@ I build **clean, high-performance interfaces and native systems** — macOS desk
 ### 🚀 Featured Projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Jaiki-839/ScriptKit"><b>✨ ScriptKit</b></a> &nbsp;<sub><b>NEW · Open-Sourced Jan 1, 2027</b></sub>
+      <br />
+      <sub>The programming language built for the work developers do around their code — pure Rust lexer, parser, explicit-stack interpreter, lexical closures, mark-and-sweep GC, and native CLI (48 tests, zero external crates). Static types, bytecode VM &amp; VS Code extension coming next.</sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+      <img src="https://img.shields.io/badge/Interpreter-10B981?style=flat-square" alt="Interpreter" />
+      <img src="https://img.shields.io/badge/48%20Tests-10B981?style=flat-square" alt="48 Tests" />
+      <img src="https://img.shields.io/badge/MIT-06B6D4?style=flat-square" alt="MIT" />
+      <br /><br />
+      <a href="https://github.com/Jaiki-839/ScriptKit">Repo →</a> &nbsp;·&nbsp; <a href="https://github.com/Jaiki-839/ScriptKit/releases/tag/v0.0.1">📦 v0.0.1 Release</a> &nbsp;·&nbsp; <a href="https://github.com/Jaiki-839/ScriptKit/blob/main/ROADMAP.md">🗺️ Roadmap</a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Jaiki-839/chronix"><b>🖥️ Chronix</b></a>
