@@ -100,6 +100,19 @@ I build **clean, high-performance interfaces and native systems** — macOS desk
       <a href="https://github.com/Jaiki-839/chronix">Repo →</a> &nbsp;·&nbsp; <a href="https://github.com/Jaiki-839/chronix/releases/tag/v0.1.0">📦 v0.1.0 DMG</a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/Jaiki-839/Discord-Archive-Viewer"><b>💬 Discord Archive Viewer</b></a>
+      <br />
+      <sub>Local-first Discord Data Package viewer — browse DMs, servers, friends, VC history &amp; Wrapped 100% offline.</sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/Next.js%2015-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/MIT-06B6D4?style=flat-square" alt="MIT" />
+      <br /><br />
+      <a href="https://github.com/Jaiki-839/Discord-Archive-Viewer">Repo →</a> &nbsp;·&nbsp; <a href="https://discord-archive-viewer.vercel.app">🌐 Live Demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/Jaiki-839/Zyro-voice-agent"><b>🎙️ ZYRO Voice Agent</b></a>
       <br />
       <sub>Windows desktop AI voice agent with 30+ OS tools, local SQLite memory &amp; 409 tests.</sub>
@@ -110,8 +123,6 @@ I build **clean, high-performance interfaces and native systems** — macOS desk
       <br /><br />
       <a href="https://github.com/Jaiki-839/Zyro-voice-agent">Repo →</a> &nbsp;·&nbsp; <a href="https://github.com/Jaiki-839/Zyro-voice-agent/releases/tag/v1.0.0">📦 v1.0.0 ZIP</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Jaiki-839/zyro-cli"><b>⚡ Zyro CLI</b></a>
       <br />
@@ -123,7 +134,9 @@ I build **clean, high-performance interfaces and native systems** — macOS desk
       <br /><br />
       <a href="https://github.com/Jaiki-839/zyro-cli">Repo →</a>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <a href="https://github.com/Jaiki-839/Cyber-sec"><b>🛡️ CyberShield</b></a>
       <br />
       <sub>Terminal security scanner with code/log/header checks, risk scoring &amp; PDF/JSON reports.</sub>
@@ -144,7 +157,7 @@ I build **clean, high-performance interfaces and native systems** — macOS desk
 | Project | Stack | Highlight |
 | --- | --- | --- |
 | [**instagram_profile_scraper**](https://github.com/Jaiki-839/instagram_profile_scraper) | `Python` `SQLite` | GraphQL analytics engine with 5 export formats & 72 tests |
-| [**ByteBasics**](https://github.com/Jaiki-839/ByteBasics) | `Next.js` `Three.js` | CS fundamentals & 3D lab — [Live](https://bytebasics.jaikikushwaha.me) |
+| [**ByteBasics**](https://github.com/Jaiki-839/ByteBasics) | `Next.js` `Three.js` | CS fundamentals & 3D lab — [Live](https://bytebasics.vercel.app/) |
 | [**pharma-site**](https://github.com/Jaiki-839/pharma-site) | `Next.js` `TypeScript` | B2B pharmaceutical distribution website |
 | [**explore-gopalganj**](https://github.com/Jaiki-839/explore-gopalganj) | `HTML` `CSS` `JS` | Local discovery web app — [Live](https://explore-gopalganj.vercel.app) |
 
